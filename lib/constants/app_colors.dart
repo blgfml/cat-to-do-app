@@ -42,6 +42,14 @@ class AppColors {
   static const Color secondaryText = Color(0xFF636E72);
   static const Color hintText = Color(0xFFB2BEC3);
   
+  // Dark Mode Colors (NEW FEATURE!)
+  static const Color darkBackground = Color(0xFF1A1A1A);
+  static const Color darkSurface = Color(0xFF2D2D2D);
+  static const Color darkCardBackground = Color(0xFF353535);
+  static const Color darkPrimaryText = Color(0xFFE0E0E0);
+  static const Color darkSecondaryText = Color(0xFFB0B0B0);
+  static const Color darkHintText = Color(0xFF757575);
+  
   // Accent colors for different categories
   static const List<Color> categoryColors = [
     softBlue,
@@ -70,5 +78,18 @@ class AppGradients {
     colors: [AppColors.brightBlue, AppColors.softBlue],
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
+  );
+  
+  // Dark Mode Gradients (NEW FEATURE!)
+  static const LinearGradient darkPrimaryGradient = LinearGradient(
+    colors: [AppColors.darkBackground, AppColors.darkSurface],
+    begin: Alignment.topLeft,
+    end: Alignment.bottomRight,
+  );
+  
+  static const LinearGradient darkCardGradient = LinearGradient(
+    colors: [AppColors.darkSurface, AppColors.darkCardBackground],
+    begin: Alignment.topCenter,
+    end: Alignment.bottomCenter,
   );
 } 
